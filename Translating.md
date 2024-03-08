@@ -1,5 +1,11 @@
 Translating the GoXLR Utility UI is a relatively straight forward process, but will depend on your general experience. The GoXLR Utility's discord server has a #translators channel for any support or questions you may have.
 
+### Notes about Translating
+Once you have the base file, please note the following:
+
+* Do *NOT* translate anything inside curly brackets (for example `{channel}`), these are special keys and should be left.
+* Try to name files relative to the 'Locale', (so British is en_GB, Italian is it_IT, etc.) Let us know if you need help here :)
+
 ### General Translations
 If you just want to provide a translation and aren't familiar with Git, your best bet is to grab the raw base file from [here](https://raw.githubusercontent.com/GoXLR-on-Linux/goxlr-ui/main/src/lang/languages/en_GB.js), translate the strings and pass the file over via either discord or a new issue.
 
