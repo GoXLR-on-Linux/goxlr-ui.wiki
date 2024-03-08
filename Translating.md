@@ -1,5 +1,7 @@
 Translating the GoXLR Utility UI is a relatively straight forward process, but will depend on your general experience. The GoXLR Utility's discord server has a #translators channel for any support or questions you may have.
 
+If you're going to attempt a translation without an IDE, I'd recommend something like [Notepad++](https://notepad-plus-plus.org/) which can syntax highlight.
+
 ### Notes about Translating
 Once you have the base file, please note the following:
 
